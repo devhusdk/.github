@@ -12,6 +12,9 @@ open source build tools behind them.
 to build, test, lint, format and release code in many languages, on top of
 Bazel. It is in active development and has no stable release yet.
 
+[rules_dx_prebuilts](https://github.com/devhusdk/rules_dx_prebuilts) holds the
+prebuilt tools that `rules_dx` downloads. You don't use it directly.
+
 ## Bazel rules
 
 These rule sets are moving out of `rules_dx` into their own repositories. They
